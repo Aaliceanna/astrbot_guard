@@ -1,0 +1,41 @@
+#是否显示调试信息
+debug : False
+
+#是否使用本地代理
+useproxy : False
+
+#轮询间隔
+check_interval : 120 
+
+#启动后停顿时间
+start_time: 120
+
+smtp:
+  #是否启用
+  enable : False,
+
+  #服务器
+  server: "smtp.qq.com",
+  #端口
+  port: 587,
+  
+  #用户邮箱
+  user: "123456789.qq.com",
+  
+  #授权码
+  token: "******",
+
+  #发送给
+  sender:  
+    - "123456789.qq.com"
+
+
+astrbot :
+  #监听端口
+  port : 6199,
+  #模块名
+  modeluname : "astrbot",
+  #目录
+  workdir: "D:/AstrBotLauncher-0.2.0",
+  #重启脚本目录
+  restart: "restart_script_dir"
